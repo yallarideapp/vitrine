@@ -1,0 +1,28 @@
+{
+  "id": "/vitrine/",
+  "name": "ڤاترين | Vitrine",
+  "short_name": "ڤاترين",
+  "description": "كل ما يحتاجه منزلك من ڤاترين في إربد. نموذج تصوّري، وليس متجراً مفتوحاً للبيع بعد.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#780000",
+  "theme_color": "#780000",
+  "categories": ["shopping"],
+  "icons": [
+    { "src": "assets/brand/app-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/brand/app-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/brand/app-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "المنتجات", "url": "./#/shop", "icons": [{ "src": "assets/brand/app-192.png", "sizes": "192x192" }] },
+    { "name": "العروض", "url": "./#/offers", "icons": [{ "src": "assets/brand/app-192.png", "sizes": "192x192" }] },
+    { "name": "السلة", "url": "./#/bag", "icons": [{ "src": "assets/brand/app-192.png", "sizes": "192x192" }] }
+  ],
+  "screenshots": [
+    { "src": "assets/brand/app-shot-1.webp", "sizes": "780x1688", "type": "image/webp", "form_factor": "narrow", "label": "الصفحة الرئيسية" },
+    { "src": "assets/brand/app-shot-2.webp", "sizes": "780x1688", "type": "image/webp", "form_factor": "narrow", "label": "المنتجات" }
+  ]
+}
